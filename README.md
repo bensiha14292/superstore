@@ -6,4 +6,4 @@ i am new to creating dashboards but i have my heart and mind set to being the be
 
 i created this with power bi 
 
-![My_Dashboard](SS.PNG)
+![My_Dashboard](Screenshot 2026-12-07 142159.png)
